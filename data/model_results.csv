@@ -1,0 +1,5 @@
+﻿model,test R²,test RMSE,test MAE,CV R² (5-fold),CV R² std
+Baseline (orta),-0.002,1.037,0.777,-0.001,0.001
+Linear Regression,0.398,0.803,0.59,0.406,0.017
+Random Forest,0.535,0.706,0.463,0.569,0.031
+XGBoost,0.549,0.696,0.462,0.58,0.03

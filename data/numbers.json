@@ -1,0 +1,228 @@
+{
+ "n_rows_raw": 30830,
+ "n_rows_clean": 22701,
+ "n_products": 4563,
+ "n_days": 10,
+ "base_days": [
+  "2026-10-20",
+  "2026-10-21",
+  "2026-10-23",
+  "2026-10-25"
+ ],
+ "checkpoints": [
+  "2026-10-29",
+  "2026-10-31",
+  "2026-11-11",
+  "2026-11-22",
+  "2026-11-26",
+  "2026-11-28"
+ ],
+ "cat_counts": {
+  "Məişət texnikası": 2794,
+  "Smartfonlar": 1769
+ },
+ "disc_share_last_full": {
+  "Məişət texnikası": 0.814,
+  "Smartfonlar": 0.753
+ },
+ "disc_mean_last_full": {
+  "Məişət texnikası": 32.0,
+  "Smartfonlar": 20.8
+ },
+ "old_markup_median": {
+  "Məişət texnikası": 1.45,
+  "Smartfonlar": 1.28
+ },
+ "label_share_all": {
+  "Məişət texnikası": {
+   "endirimsiz": 14.8,
+   "qeyri-müəyyən": 5.8,
+   "real": 16.4,
+   "şübhəli": 63.0
+  },
+  "Smartfonlar": {
+   "endirimsiz": 10.8,
+   "qeyri-müəyyən": 12.3,
+   "real": 25.4,
+   "şübhəli": 51.6
+  }
+ },
+ "label_share_disc": {
+  "Məişət texnikası": {
+   "qeyri-müəyyən": 6.8,
+   "real": 19.3,
+   "şübhəli": 73.9
+  },
+  "Smartfonlar": {
+   "qeyri-müəyyən": 13.8,
+   "real": 28.5,
+   "şübhəli": 57.8
+  }
+ },
+ "rules_disc": {
+  "Məişət texnikası": {
+   "R1_phantom_old": 0.982,
+   "R2_permanent": 0.81
+  },
+  "Smartfonlar": {
+   "R1_phantom_old": 0.936,
+   "R2_permanent": 0.593
+  }
+ },
+ "r3_seen": {
+  "Məişət texnikası": {
+   "size": 2093,
+   "mean": 0.805
+  },
+  "Smartfonlar": {
+   "size": 1240,
+   "mean": 0.752
+  }
+ },
+ "event_day": "2026-11-11",
+ "event_n_disc": 526,
+ "event_adv_mean": 20.9,
+ "event_real_mean": -1.5,
+ "event_no_saving": 0.867,
+ "event_price_up_all": 0.272,
+ "event_n_all": 633,
+ "models": {
+  "Baseline (orta)": {
+   "test R²": -0.002,
+   "test RMSE": 1.037,
+   "test MAE": 0.777,
+   "CV R² (5-fold)": -0.001,
+   "CV R² std": 0.001
+  },
+  "Linear Regression": {
+   "test R²": 0.398,
+   "test RMSE": 0.803,
+   "test MAE": 0.59,
+   "CV R² (5-fold)": 0.406,
+   "CV R² std": 0.017
+  },
+  "Random Forest": {
+   "test R²": 0.535,
+   "test RMSE": 0.706,
+   "test MAE": 0.463,
+   "CV R² (5-fold)": 0.569,
+   "CV R² std": 0.031
+  },
+  "XGBoost": {
+   "test R²": 0.549,
+   "test RMSE": 0.696,
+   "test MAE": 0.462,
+   "CV R² (5-fold)": 0.58,
+   "CV R² std": 0.03
+  }
+ },
+ "best": "XGBoost",
+ "importance": {
+  "badge_bestseller": 0.0,
+  "badge_official": 0.0,
+  "suspicious": 0.0,
+  "badge_new": 0.001,
+  "disc_share_base": 0.001,
+  "badge_premium": 0.004,
+  "real_disc": 0.004,
+  "cat": 0.017,
+  "disc": 0.019,
+  "price_range": 0.023,
+  "brand_g": 0.159,
+  "ptype": 0.198,
+  "log_price": 0.207,
+  "age_rank": 0.664
+ },
+ "lin_coef": {
+  "Məhsulun yeniliyi (ID)": -0.493,
+  "Qiymət (log)": -0.304,
+  "Rəsmi satıcı": -0.067,
+  "Endirimli günlərin payı": -0.042,
+  "Partner Premium": -0.02,
+  "Endirim %": 0.004,
+  "Qiymət dəyişkənliyi": 0.021,
+  "Şübhəli endirim": 0.032,
+  "Ən çox satılan": 0.035,
+  "Real endirim": 0.037,
+  "Yenilik": 0.073
+ },
+ "brand_coef": {
+  "Hope": -1.33,
+  "Pozis": -1.08,
+  "No Brand": -1.01,
+  "Digər": -1.01,
+  "Infinix": -0.85,
+  "Shivaki": -0.67,
+  "Biryusa": -0.65,
+  "Bosch": -0.62,
+  "Eurolux": -0.61,
+  "Beko": -0.58,
+  "LG": -0.51,
+  "Hofmann": -0.3,
+  "Xiaomi": -0.16,
+  "Samsung": -0.13,
+  "Honor": -0.05
+ },
+ "base_brand": "Apple",
+ "growth_n": 3447,
+ "growth_share": 0.213,
+ "growth_mean": 0.88,
+ "growth_span_days": 38.5,
+ "spearman_rc_first": 0.496,
+ "pop_by_label": {
+  "Məişət texnikası": {
+   "endirimsiz": 0.13,
+   "qeyri-müəyyən": 0.3,
+   "real": 0.71,
+   "şübhəli": 0.34
+  },
+  "Smartfonlar": {
+   "endirimsiz": 0.6,
+   "qeyri-müəyyən": 0.75,
+   "real": 1.0,
+   "şübhəli": 1.01
+  }
+ },
+ "example": {
+  "name": "Smartfon Xiaomi Redmi 15 8GB/256GB Black",
+  "price_min": 441.0,
+  "price_max": 461.82,
+  "old_min": 488.0,
+  "old_max": 999.99,
+  "n": 7
+ },
+ "bf": {
+  "Smartfonlar": {
+   "n_disc": 1032,
+   "adv": 24.6,
+   "real": -0.67,
+   "no_saving": 0.732,
+   "price_up_all": 0.288,
+   "price_down_all": 0.261,
+   "disc_share": 0.849
+  },
+  "Məişət texnikası": {
+   "n_disc": 2008,
+   "adv": 31.9,
+   "real": -0.76,
+   "no_saving": 0.839,
+   "price_up_all": 0.197,
+   "price_down_all": 0.141,
+   "disc_share": 0.819
+  }
+ },
+ "growth_by_cat": {
+  "Məişət texnikası": {
+   "n": 2235,
+   "share": 0.115,
+   "mean": 0.231
+  },
+  "Smartfonlar": {
+   "n": 1212,
+   "share": 0.394,
+   "mean": 2.082
+  }
+ },
+ "n_products_labeled": 4563,
+ "n_products_all": 5594
+}
